@@ -1,6 +1,6 @@
 {
-    "ApiID":12345678,
-    "ApiHash":"your_api_hash_here",
+    "ApiID":123,
+    "ApiHash":"13ad",
     "Token":"",
-    "Admins":[5283307445]
+    "Admins":[]
 }
